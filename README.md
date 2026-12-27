@@ -1,6 +1,6 @@
 # 👋 Hi, I’m Ruturaj
 
-![DevOps Engineer](https://img.shields.io/badge/Role-QA%20Engineer-blue)
+![DevOps Engineer](https://img.shields.io/badge/Role-DEVOPS%20Engineer-blue)
 ![Automation](https://img.shields.io/badge/Automation-Selenium%20%7C%20Java-brightgreen)
 ![Security](https://img.shields.io/badge/Security-Web%20%26%20API%20Testing-red)
 ![Experience](https://img.shields.io/badge/Experience-4%2B%20Years-success)
