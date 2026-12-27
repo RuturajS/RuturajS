@@ -1,6 +1,6 @@
 # 👋 Hi, I’m Ruturaj
 
-![QA Engineer](https://img.shields.io/badge/Role-QA%20Engineer-blue)
+![DevOps Engineer](https://img.shields.io/badge/Role-QA%20Engineer-blue)
 ![Automation](https://img.shields.io/badge/Automation-Selenium%20%7C%20Java-brightgreen)
 ![Security](https://img.shields.io/badge/Security-Web%20%26%20API%20Testing-red)
 ![Experience](https://img.shields.io/badge/Experience-4%2B%20Years-success)
@@ -8,7 +8,7 @@
 
 ---
 ## 👨‍💻 About Me
-- 🧪 **QA Professional with 4+ years of experience** in Manual, Automation, and Security Testing.
+- 🧪 **DevSecOps Engineer Professional with 5+ years of experience** in Manual, Automation, and Security Testing and CICD pipeline.
 - 🤖 Expertise in **Selenium Automation (Java)**, API testing, and performance testing  
 - 🔐 Hands-on experience in **Web & API Security Testing**, bug bounty research, and ethical hacking  
 - 🧠 Exploring **AI-driven automation** and real-world AI use cases in QA & security workflows  
@@ -17,7 +17,7 @@
 ---
 ## 🛠️ Tech Stack
 **Testing & Automation**  
-- Selenium | Java | Maven | Manual Testing | Regression Testing  
+- Selenium | Java | Maven | Manual Testing | Regression Testing  | CICD | AZURE | AWS | GITHUB
 **API & Performance**  
 - REST APIs | Postman | JMeter | Burp Suite  
 **Security**  
